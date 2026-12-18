@@ -29,8 +29,12 @@ public class Ejercicio3RelacionGIT {
         // =========================================================================
         
         // Escribe tu código aquí debajo:    
-    
+        PersonaJesus alumno = new PersonaJesus("Jesús" , 20 , "Obeilar" );
         
-        
+        System.out.println("Codigo completado por: " + alumno.obtenerNombre()
+                + " Edad: " + alumno.obtenerEdad() 
+                + " Ciudad: " + alumno.obtenerCiudad());
+        FichaJugador jesus = new FichaJugador("Jesús" , "" , "Hollow Knight: Silksong" , 85);
+        jesus.presentarJugador();
     }
 }
