@@ -19,8 +19,7 @@ public class Ejercicio3RelacionGIT {
         // Ficha de ejemplo del profesor (NO MODIFICAR)
         FichaJugador profe = new FichaJugador("Profesor DAM", "MasterCode", "Age of Empires II", 85);
         profe.presentarJugador();
-        personaManel Manel = new personaManel("Manel","Granada",18);
-        System.out.printf("Código completado por " + Manel.getNombre() + " - Edad: " + Manel.getEdad()  + " - Ciudad: " + Manel.getCiudad());;
+
         // =========================================================================
         // TODO (TAREA DEL ALUMNO):
         // 1. Cambia a TU PROPIA RAMA (tarea-tunombre-tuapellido) antes de escribir.
