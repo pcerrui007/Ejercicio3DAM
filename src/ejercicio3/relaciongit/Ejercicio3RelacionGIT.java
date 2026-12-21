@@ -29,8 +29,8 @@ public class Ejercicio3RelacionGIT {
         // =========================================================================
         
         // Escribe tu código aquí debajo:    
-    
         
-        
+        PersonaYara persona = new PersonaYara("Yara", 18, "Granada");
+        System.out.println("Código completado por " + persona.getNombre() + " - Edad: " + persona.getEdad() + " - Ciudad: " + persona.getCiudad());
     }
 }
