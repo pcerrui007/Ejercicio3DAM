@@ -28,7 +28,13 @@ public class Ejercicio3RelacionGIT {
         // 3. Llama al método .presentarJugador() para mostrar tu tarjeta en consola.
         // =========================================================================
         
-        // Escribe tu código aquí debajo:    
+        FichaJugador miFicha = new FichaJugador("Antonio Ruiz", "Anruor12", "Rocket League", 62);
+        miFicha.presentarJugador();
+
+        PersonaAntonio antonio = new PersonaAntonio("Antonio", 18, "Córdoba");
+        System.out.println("Código completado por " + antonio.getNombre()
+            + " - Edad: " + antonio.getEdad()
+            + " - Ciudad: " + antonio.getCiudad());    
     
         
         
